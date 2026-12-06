@@ -14,7 +14,7 @@ Cihaz: Intel Core i5-11320H, CPU
 | YOLO26n | 56.131 | 17.815 |
 
 Gözle baktığımda:
-- YOLO11n bazı karelerde sarı aracı `traffic light` olarak etiketledi ve birkaç aracı tek büyük `truck` kutusuna aldı. YOLO26n incelediğim karelerde `car` dedi, ama o da bazı araçları tek kutuda birleştirdi.
+- YOLO11n bazı karelerde sarı aracı traffic light olarak etiketledi ve birkaç aracı tek büyük truck kutusuna aldı. YOLO26n incelediğim karelerde car dedi, ama o da bazı araçları tek kutuda birleştirdi.
 - İkisi de otoparktaki küçük araçların çoğunu kaçırdı.
 
 ## Çalıştırma
