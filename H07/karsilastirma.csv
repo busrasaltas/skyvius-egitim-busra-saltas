@@ -1,3 +1,0 @@
-model,cihaz,imgsz,conf,isinma_kare,olculen_kare,ortalama_ms,fps,nms
-yolo11n.pt,cpu,640,0.25,10,100,55.521,18.011,kutuphane/model varsayilani
-yolo26n.pt,cpu,640,0.25,10,100,56.131,17.815,kutuphane/model varsayilani
